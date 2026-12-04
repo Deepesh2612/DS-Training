@@ -1,2 +1,2 @@
-# Leetcode
+# DS Training
 Practice
